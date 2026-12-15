@@ -2,10 +2,10 @@
   "status": "candidate",
   "source": "NOAA SSCOFS FVCOM",
   "dataType": "modeled_surface_temperature",
-  "temperatureC": 7.96,
-  "temperatureF": 46.3,
-  "modelValidUTC": "2026-12-14T06:00:00Z",
-  "modelCycleUTC": "2026-12-14T03:00:00Z",
+  "temperatureC": 9.22,
+  "temperatureF": 48.6,
+  "modelValidUTC": "2026-12-15T06:00:00Z",
+  "modelCycleUTC": "2026-12-15T03:00:00Z",
   "sampleCenter": {
     "lat": 48.69,
     "lon": -122.55
@@ -14,8 +14,8 @@
   "nodesInArea": 187,
   "validNodes": 187,
   "temperatureRangeC": [
-    7.56,
-    9.01
+    8.73,
+    9.37
   ],
   "selectedSurfaceLayer": 0,
   "sigmaAtSelectedLayer": -0.0158,
@@ -25,7 +25,7 @@
     "node"
   ],
   "temperatureUnitsOriginal": "degrees_C",
-  "sourceFile": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/nosofs/prod/sscofs.20261214/sscofs.t03z.20261214.fields.f003.nc",
+  "sourceFile": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/nosofs/prod/sscofs.20261215/sscofs.t03z.20261215.fields.f003.nc",
   "note": "NOAA modeled surface-water temperature, not a measured observation. Not for navigation.",
-  "generatedUTC": "2026-12-14T05:06:47Z"
+  "generatedUTC": "2026-12-15T05:07:54Z"
 }
